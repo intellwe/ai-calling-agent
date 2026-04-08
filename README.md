@@ -189,6 +189,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - [@FardinHash](https://github.com/FardinHash) -> [LinkedIn](https://linkedin.com/in/fardinkai)
 - [@RianaAzad](https://github.com/RianaAzad) -> [LinkedIn](https://linkedin.com/in/riana-azad)
+- [@Siyarbekir47](https://github.com/Siyarbekir47) -> [LinkedIn](https://www.linkedin.com/in/ramazan-duran/) — Gemini Live API integration
 
 ## ⚠️ Disclaimer
 
