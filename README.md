@@ -100,15 +100,15 @@ PORT=8000
 
 ### Voice Options
 
-**OpenAI voices:** `alloy`, `echo`, `fable`, `onyx`, `nova`, `shimmer`
+**OpenAI voices:** `alloy`, `ash`, `ballad`, `coral`, `echo`, `sage`, `shimmer`, `verse`, `marin`, `cedar`
 
 **Gemini voices (30 available):** `Aoede`, `Kore`, `Puck`, `Charon`, `Fenrir`, `Leda`, `Sulafat`, `Zephyr` and [more](https://ai.google.dev/gemini-api/docs/speech-generation)
 
 ### Model Options
 
-**OpenAI:** `gpt-4o-realtime-preview`, `gpt-4o-realtime-preview-2024-10-01`
+**OpenAI:** `gpt-realtime-2025-08-28`, `gpt-4o-realtime-preview` (and more on [platform.openai.com](https://platform.openai.com/docs))
 
-**Gemini:** `models/gemini-3.1-flash-live-preview`, `models/gemini-2.5-flash-native-audio-preview-12-2025`
+**Gemini:** `models/gemini-3.1-flash-live-preview`, `models/gemini-2.5-flash-native-audio-preview-12-2025` (also more to find online)
 
 ## API Endpoints
 

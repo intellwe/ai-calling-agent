@@ -54,8 +54,8 @@ SYSTEM_MESSAGE = load_prompt("system_prompt")
 # ---------------------------------------------------------------------------
 
 # OpenAI
-OPENAI_VOICE = os.getenv("OPENAI_VOICE", "shimmer")
-OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-realtime-preview")
+OPENAI_VOICE = os.getenv("OPENAI_VOICE", "marin")
+OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-realtime-2025-08-28")
 OPENAI_WS_URL = (
     f"wss://api.openai.com/v1/realtime?model={OPENAI_MODEL}"
 )
